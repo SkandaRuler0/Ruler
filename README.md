@@ -1,6 +1,6 @@
 # Student Complaint & Feedback Portal
 
-GitHub Pages-ready static website.
+
 
 Files:
 - index.html — home page / entry point
